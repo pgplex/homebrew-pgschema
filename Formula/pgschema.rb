@@ -1,9 +1,9 @@
 class Pgschema < Formula
   desc "Terraform-style, declarative schema migration for Postgres"
   homepage "https://www.pgschema.com"
-  url "https://github.com/pgplex/pgschema/releases/download/v3.0.0/pgschema-3.0.0-darwin-arm64"
-  version "3.0.0"
-  sha256 "a24c0142bfe7c367d2dc90a40c3dcb4c93c09889e77de6c142035e56763d0000"
+  url "https://github.com/pgplex/pgschema/releases/download/v3.0.1/pgschema-3.0.1-darwin-arm64"
+  version "3.0.1"
+  sha256 "8c9e38eb53ac54db74d78cd249c547aa73784414eb15ec0791ae4fabb9a1382f"
   license "Apache-2.0"
 
   def install
